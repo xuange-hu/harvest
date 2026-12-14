@@ -1,0 +1,8 @@
+{
+  "streams": [
+    {"name":"customer-archive","algorithm":"RSA-2048","retention_years":12,"sensitivity":"high"},
+    {"name":"telemetry","algorithm":"ML-KEM-768","retention_years":9,"sensitivity":"medium","hybrid":false},
+    {"name":"session-cache","algorithm":"AES-256-GCM","retention_years":0.01,"sensitivity":"low"},
+    {"name":"opaque-feed","algorithm":"","retention_years":1,"sensitivity":"low"}
+  ]
+}
