@@ -6,20 +6,24 @@
 
 ```bash
 cd harvest
-python -m pip install -e .
+python -m pip install "harvest @ git+https://github.com/xuange-hu/harvest@v1"
 python -m harvest --streams config/streams.json
 python -m harvest --streams config/streams.json --format json
 python -m harvest --streams config/streams.json --fail-on critical
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 harvest report
-  scanned   : 3
-  findings  : 2
-  [critical  ] HV001 streams.json:1 decade-long sensitive data on classical crypto
+  scanned   : 4
+  findings  : 3
+  [critical] HV001 streams.json:1 decade-long sensitive data on classical crypto
              evidence: stream=customer-archive years=12 algo=RSA-2048 sensitivity=high
+  [medium  ] HV003 streams.json:2 PQC without hybrid mode
+             evidence: stream=telemetry algo=ML-KEM-768 hybrid=false
+  [medium  ] HV004 streams.json:4 unknown algorithm cannot be assessed
+             evidence: stream=opaque-feed algorithm=<empty>
 ```
 
 ## 规则表
