@@ -1,5 +1,8 @@
 # harvest
 
+
+[![ci](https://github.com/xuange-hu/harvest/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xuange-hu/harvest/actions/workflows/ci.yml) [![v1](https://img.shields.io/badge/tag-v1-blue)](https://github.com/xuange-hu/harvest/releases/tag/v1)
+
 **今天被采集的加密流量,量子成熟后可以回头解密。harvest 用「留存年数 × 算法抗量子性 × 敏感度」三维矩阵,算出哪些数据流现在就必须迁移。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
